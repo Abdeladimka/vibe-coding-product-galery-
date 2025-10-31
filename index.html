@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Product Gallery</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="light">
+  <!-- ---------- Header Section ---------- -->
+  <header>
+    <h1>Product Gallery</h1>
+    <div class="theme-toggle">
+      <label for="themeSwitch" class="toggle-label">Light / Dark</label>
+      <input type="checkbox" id="themeSwitch" />
+    </div>
+  </header>
+ <!-- ---------- Infinite Slider Section ---------- -->
+  <div class="slider-container">
+    <div class="slider-track">
+      <!-- Duplicate image sequence twice for seamless loop -->
+      <!-- 50 slides total (repeat sequence twice) -->
+      <div class="slide"><img src="img 1.jpg" alt="Slide 1" /></div>
+      <div class="slide"><img src="img 2.jpg" alt="Slide 2" /></div>
+      <div class="slide"><img src="img 3.jpg" alt="Slide 3" /></div>
+      <!-- ... Repeat up to img 25.jpg -->
+      <div class="slide"><img src="img 2.jpg" alt="Slide 25" /></div>
+
+      <!-- Repeat the same sequence again for infinite loop -->
+      <div class="slide"><img src="img 1.jpg" alt="Slide 1" /></div>
+      <div class="slide"><img src="img 2.jpg" alt="Slide 2" /></div>
+      <div class="slide"><img src="img 3.jpg" alt="Slide 3" /></div>
+      <!-- ... Repeat up to img 25.jpg -->
+      <div class="slide"><img src="img 2.jpg" alt="Slide 25" /></div>
+    </div>
+  </div>
+
+  <!-- ---------- Gallery Section ---------- -->
+  <section class="gallery">
+    <div class="card">
+      <img src="img 1.jpg" alt="Product 1" />
+      <h3>Product 1</h3>
+      <p>Description of the product 1</p>
+    </div>
+    <div class="card">
+      <img src="img 2.jpg" alt="Product 2" />
+      <h3>Product 2</h3>
+      <p>Description of the product 2</p>
+    </div>
+    <div class="card">
+      <img src="img 3.jpg" alt="Product 3" />
+      <h3>Product 3</h3>
+      <p>Description of the product 3</p>
+    </div>
+    <div class="card">
+      <img src="img 1.jpg" alt="Product 1" />
+      <h3>Product 1</h3>
+      <p>Description of the product 1</p>
+    </div>
+    <div class="card">
+      <img src="img 2.jpg" alt="Product 2" />
+      <h3>Product 2</h3>
+      <p>Description of the product 2</p>
+    </div>
+    <div class="card">
+      <img src="img 3.jpg" alt="Product 3" />
+      <h3>Product 3</h3>
+      <p>Description of the product 3</p>
+    </div>
+    <div class="card">
+      <img src="img 1.jpg" alt="Product 1" />
+      <h3>Product 1</h3>
+      <p>Description of the product 1</p>
+    </div>
+    <div class="card">
+      <img src="img 2.jpg" alt="Product 2" />
+      <h3>Product 2</h3>
+      <p>Description of the product 2</p>
+    </div>
+    <div class="card">
+      <img src="img 3.jpg" alt="Product 3" />
+      <h3>Product 3</h3>
+      <p>Description of the product 3</p>
+    </div>
+  </section>
+
+  <script src="script.js">
+    
+  </script>
+</body>
+</html>
